@@ -1,0 +1,66 @@
+@charset "UTF-8";
+body {
+    background-color: #f0f2f5; 
+    min-height: 100vh;
+    display: flex;
+    align-items: center;    
+    justify-content: center;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.login-container {
+    width: 100%;
+    max-width: 550px; 
+    padding: 20px;    
+}
+
+.login-card {
+    border: none;
+    border-radius: 15px;
+    background: white;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+/* Inputs más cómodos */
+.form-control {
+    padding: 12px 15px; /* Un poco más de altura */
+    font-size: 1rem;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #0056b3;
+    background-color: #f8f9fa;
+}
+
+.input-group-text {
+    border-color: #ced4da;
+    background-color: #f8f9fa;
+}
+
+.btn-primary {
+    padding: 12px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    background-color: #0056b3;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #004494;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.3);
+}
+
+.hover-link:hover {
+    color: #0056b3 !important;
+    text-decoration: underline !important;
+}
+
+
+h4 {
+    white-space: nowrap; 

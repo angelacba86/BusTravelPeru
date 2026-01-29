@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+.logo-header {
+	width: 200px;
+	height: 100px;
+}
+
+.navbar-nav .nav-link {
+	color: #01477B !important; /* Tu azul oscuro */
+	font-weight: 500; /* Opcional: para que se vea un poco más grueso */
+}
+
+/* Efecto cuando pasas el mouse por encima */
+.navbar-nav .nav-link:hover {
+	color: #d9534f;
+	/* Ejemplo: Cambia a rojo o a otro color al pasar el mouse */
+}
+
+/* Para el enlace que está "activo" (la página actual) */
+.navbar-nav .nav-link.active {
+	color: #012C7B !important;
+	font-weight: bold;
+	border-bottom: 2px solid #012C7B; /* Un detalle elegante */
+}
+
+.nav-pills .nav-link {
+    color: #012C7B; 
+    font-weight: 500;
+}
+
+/* Efecto Hover (al pasar el mouse por un inactivo) */
+.nav-pills .nav-link:hover {
+    background-color: rgba(11, 37, 69, 0.1); /* Un azul muy clarito y transparente */
+    color: #012C7B;
+}
+
+/* ESTILO DEL BOTÓN ACTIVO (La píldora rellena) */
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    background-color: #012C7B !important; /* Fondo Azul Oscuro */
+    color: white !important; /* Texto Blanco */
+}
